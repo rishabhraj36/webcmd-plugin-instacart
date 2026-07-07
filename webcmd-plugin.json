@@ -1,0 +1,6 @@
+{
+  "name": "instacart",
+  "version": "0.1.0",
+  "description": "Instacart marketplace commands for Webcmd",
+  "webcmd": ">=0.1.2"
+}

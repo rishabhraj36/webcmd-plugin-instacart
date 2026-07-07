@@ -1,0 +1,9 @@
+{
+  "name": "webcmd-plugin-instacart",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Instacart marketplace commands for Webcmd",
+  "peerDependencies": {
+    "@agentrhq/webcmd": ">=0.1.2"
+  }
+}
